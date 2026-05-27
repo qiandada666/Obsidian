@@ -1,0 +1,2 @@
+# Obsidian
+log diary
